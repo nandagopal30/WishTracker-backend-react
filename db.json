@@ -1,0 +1,22 @@
+{
+  "wishlist": [
+    {
+      "id": "77b5",
+      "wish": "bike",
+      "reason": "rasalle",
+      "purchased": true
+    },
+    {
+      "id": "39bc",
+      "wish": "car",
+      "reason": "athum rasalle",
+      "purchased": false
+    },
+    {
+      "id": "d086",
+      "wish": "ff",
+      "reason": "ffff",
+      "purchased": false
+    }
+  ]
+}
